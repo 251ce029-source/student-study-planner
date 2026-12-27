@@ -35,3 +35,4 @@ Conclusion
 
 Student Study Planner helps students organize their study activities easily and effectively. student-study-planner
 A simple web application to organize student study tasks, subjects, and deadlines.
+
